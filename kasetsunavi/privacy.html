@@ -64,7 +64,7 @@
 <h2>2. 取得する情報</h2>
 <p>本アプリは、お客様が入力・作成したデータを<strong>お使いの端末内に</strong>保存します。ログインして同期を使う場合に限り、下記「端末間の共有のためのログイン（任意）」のとおり、その写しを当事業者が利用する Google LLC の Firebase に保存します。当事業者は、この写しを同期の提供のためにのみ扱い、閲覧・分析・販売には利用しません。また、定期購読の購入と購入状況の確認に限り、下記「定期購読の購入で処理される情報」がストアおよび購入管理サービスで処理されます。</p>
 <p>【当事業者が取得する情報】</p>
-<ul><li>定期購読の購入状況（下記）と、ログインを選んだ場合に限り、ログインの情報と同期するデータの写し（下記「端末間の共有のためのログイン（任意）」）です。本アプリは利用登録なしで使え、利用状況の収集・解析と広告識別子の取得は行いません。位置情報は、お客様が端末で記録し、同期したもののほかは取得しません。</li></ul>
+<ul><li>定期購読の購入状況（下記）と、ログインを選んだ場合に限り、ログインの情報と同期するデータの写し（下記「端末間の共有のためのログイン（任意）」）です。本アプリは利用登録なしで使え、広告識別子の取得は行いません。利用状況は、下記「匿名の利用状況と、解約・退会の理由」のとおり、お客様・端末を特定しない回数だけを受け取ります。位置情報は、お客様が端末で記録し、同期したもののほかは取得しません。</li></ul>
 <p>【端末内にのみ保存される情報（当事業者は取得しません）】</p>
 <ul><li>現場（プロジェクト）の名前と設定</li><li>取り込んだ図面（PDF・画像・DXF）と、図面ごとの縮尺</li><li>図面に置いた仮設資材・重機・車両のスタンプ、足場ライン・工区・区切り線、範囲、動線と、その名前・寸法</li><li>配置日（日付・時間帯）と、配置日ごとの配置</li><li>色の設定・凡例・出力の言語などの各種の設定</li><li>音声入力で入れた文字（入力欄の文字として保存します。マイクの音声は端末の中で文字にするだけで、録音・保存・送信はしません）</li></ul>
 <p>これらのデータは、お客様が PDF・Excel の配置図、現場のバックアップファイル（zip） として出力・共有した場合を除き、端末外に出ることはありません。共有後の取り扱いはお客様の管理下となります。</p>
@@ -73,6 +73,8 @@
 <p>【端末間の共有のためのログイン（任意）】<br>ログインは任意です。ログインしなくても、クラウドでの共有以外の機能をすべて利用できます。現場を自分の他の端末や同じ組織の人と共有するために、お客様がログインを選んだ場合に限り、次の情報を Google LLC の Firebase（Firebase Authentication・Cloud Firestore・Cloud Storage for Firebase・Cloud Functions for Firebase）で処理します。</p>
 <ul><li>メールアドレスと、ログインの方法（メール・Google・Apple）</li><li>Firebase が発行する利用者 ID（英数字の識別子）</li><li>メールで登録した場合のパスワード（Firebase Authentication が管理し、当事業者は見ることができません）</li><li>Google または Apple でログインした場合に各社から受け取るメールアドレス（Apple で「メールを非公開」を選んだ場合は、Apple が発行する転送用のアドレス）</li><li>アプリが付ける利用者の番号と表示名、所属する組織と、組織への招待コード（1 回だけ使え、7 日で失効します）</li><li>共有をオンにした現場の写し（上記「端末内にのみ保存される情報」の現場の内容を zip にまとめたもの）と、その現場名・更新日時・更新した利用者。上に記載の「端末外に出ることはありません」の例外として、ログインして共有した場合に限り、Cloud Storage for Firebase と Cloud Firestore に保存します。同じ組織の人が読むことができます</li><li>会社として契約した場合の、Pro の利用期限</li></ul>
 <p>ログインした場合、購入状況の確認のため RevenueCat に送る利用者 ID は、上記の Firebase の利用者 ID になります（メールアドレスは送信しません）。</p>
+<p>【匿名の利用状況と、解約・退会の理由】</p>
+<ul><li>アプリの改善のため、どの機能を使ったかの 1 日ごとの回数と、アプリの版・端末の種類・言語・プランの区分（無料・無料体験・有料）・インストールからの日数の区分・使う頻度の区分を、1 日 1 回、当事業者が利用する Google LLC の Firebase（Cloud Functions for Firebase・Cloud Firestore）へ送信します。ログインしていなくても送信します。</li><li>お客様・端末を特定する情報（利用者 ID・端末 ID・広告識別子・メールアドレス・入力した内容・図面や写真・位置）は送信しません。送信元の IP アドレスも保存しません（不正な送信を防ぐ回数の制限のため、IP アドレスから作った照合用の値を一時的に使います）。</li><li>アプリ内の「匿名の利用状況を送る」をオフにすると、記録も送信も止め、端末に貯めた回数も消します。</li><li>定期購読の解約とアカウントの削除のときに、やめる理由（任意）をお聞きします。回答（理由・自由記入・プランと端末の区分）は、アカウント・メールアドレス・組織と結び付けずに保存します。自由記入には、お名前・住所・現場名などを書かないでください。</li></ul>
 <p>【音声入力】</p>
 <ul><li>音声入力を使うと、話した内容は端末の音声認識機能で文字に変換されます。</li><li>iPhone・iPad では、変換は端末の中だけで行い、音声を外部（Apple のサーバーを含む）へ送信しません。端末の中で変換できない機種では、音声入力は使えません。</li><li>Android では、端末の中での変換に対応した機種では端末の中で変換します。対応していない機種では、OS の音声認識機能により Google のサーバーで処理される場合があります（Google のプライバシーポリシーが適用されます）。</li><li>当事業者は音声データを取得・保存しません。マイクの使用は、端末の設定からいつでも止められます。</li></ul>
 </article>
@@ -83,6 +85,7 @@
 <p>端末内のデータは、本アプリの機能を提供するためにのみ、お客様の端末内で処理されます。</p>
 <p>ログインの情報（任意）は、次の目的にのみ利用します。分析・広告・販売には利用しません。</p>
 <ul><li>ログインと、ご本人の確認</li><li>端末をまたいだ購入状況の引き継ぎ</li><li>現場の共有（自分の端末どうしと、同じ組織の人との間）とバックアップ、会社の契約の確認</li><li>パスワードの再設定の案内</li><li>アカウントに関するお問い合わせへの対応、不正利用の防止</li></ul>
+<p>匿名の利用状況と、解約・退会の理由（任意）は、アプリの改善（よく使われる機能・使いにくい箇所・やめる理由の把握）にだけ使います。お客様を特定する目的、広告・販売には利用しません。</p>
 </article>
 <article>
 <h2>4. 第三者提供</h2>
@@ -96,6 +99,7 @@
 <h2>5. 外国にある第三者への提供</h2>
 <p>購入状況の確認に RevenueCat, Inc.（米国）を利用するため、匿名の利用者 ID と購入記録が米国で処理されます。同社は、同社のプライバシーポリシーおよびデータ処理規約に基づく安全管理措置を講じています。米国の個人情報保護制度については、個人情報保護委員会が公表している情報をご参照ください。</p>
 <p>ログイン（任意）の情報は、Google LLC（米国）の Firebase で処理されます。共有した現場の写しは日本国内（東京リージョン）に保存しますが、ログインの処理（Firebase Authentication）は米国その他の国で行われる場合があります。同社は、同社のデータ処理規約に基づく安全管理措置を講じています。米国の個人情報保護制度については、個人情報保護委員会が公表している情報をご参照ください。</p>
+<p>匿名の利用状況と、解約・退会の理由は、Google LLC（米国）の Firebase で処理され、日本国内（東京リージョン）に保存します。米国の個人情報保護制度については、個人情報保護委員会が公表している情報をご参照ください。</p>
 <p>当事業者のほかのアプリを紹介するための一覧は、GitHub, Inc.（米国）の GitHub Pages から取得するため、取得の通信（端末の IP アドレス等）は米国その他の国で処理される場合があります。米国の個人情報保護制度については、個人情報保護委員会が公表している情報をご参照ください。</p>
 </article>
 <article>
@@ -104,7 +108,7 @@
 </article>
 <article>
 <h2>7. 保有期間</h2>
-<ul><li>購入状況の記録は、RevenueCat, Inc. のサービス上で、定期購読の管理に必要な期間保存されます。</li><li>ログイン（任意）の情報と、クラウドに共有した現場の写しは、アカウントを削除するまで保存します。アカウントの削除は、お問い合わせ窓口からご依頼ください。ご本人の確認のうえ、ログインの情報と、ご自身が共有した現場の写しを削除します。</li><li>端末内のデータは、お客様が削除するかアプリをアンインストールするまで端末内に保存されます。保存期間はお客様の管理下にあります。</li></ul>
+<ul><li>購入状況の記録は、RevenueCat, Inc. のサービス上で、定期購読の管理に必要な期間保存されます。</li><li>ログイン（任意）の情報と、クラウドに共有した現場の写しは、アカウントを削除するまで保存します。アプリ内の「クラウド共有」の画面の「アカウントを削除」で、いつでも削除できます。削除すると、ログインの情報・組織への所属・発行した招待コード・自分の組織でクラウドに共有した現場の写しを削除します。端末の中のデータは削除しません。会社として契約した場合の Pro の利用期限は請求の記録として残り、アカウントを削除しても契約は解約されません（解約はお問い合わせ窓口からご連絡ください）。</li><li>匿名の利用状況は日ごとの合計として、解約・退会の理由は 1 件ずつ、改善に必要な期間（目安として 3 年）保存します。どちらもお客様と結び付かないため、個別に削除することはできません。</li><li>端末内のデータは、お客様が削除するかアプリをアンインストールするまで端末内に保存されます。保存期間はお客様の管理下にあります。</li></ul>
 </article>
 <article>
 <h2>8. ユーザーの権利</h2>
@@ -139,7 +143,7 @@
 <h2>2. Information We Collect</h2>
 <p>This app stores the data you enter and create <strong>on your own device</strong>. Only if you sign in and use sync is a copy of that data stored in Firebase of Google LLC, which the Operator uses, as described below under &quot;Optional sign-in for sharing between your devices&quot;. The Operator handles that copy only to provide sync and never views, analyzes or sells it. Only for purchasing a subscription and checking its status is the information described below under &quot;Information processed for subscription purchases&quot; processed by the store and a purchase-management service.</p>
 <p>[Information the Operator collects]</p>
-<ul><li>The subscription purchase status (see below) and, only if you choose to sign in, your sign-in information and the copy of the data you sync (see &quot;Optional sign-in for sharing between your devices&quot; below). The app works without registration and performs no usage analytics or advertising-identifier collection. No location is collected except what you record on your device and sync.</li></ul>
+<ul><li>The subscription purchase status (see below) and, only if you choose to sign in, your sign-in information and the copy of the data you sync (see &quot;Optional sign-in for sharing between your devices&quot; below). The app works without registration and performs no advertising-identifier collection. For usage, only counts that do not identify you or your device are received, as described below under &quot;Anonymous usage data and reasons for leaving&quot;. No location is collected except what you record on your device and sync.</li></ul>
 <p>[Information stored only on your device (not collected by the Operator)]</p>
 <ul><li>Site (project) names and settings</li><li>Drawings you import (PDF, images and DXF) and the scale of each drawing</li><li>Stamps of temporary materials, machines and vehicles placed on drawings, scaffold lines, zones, dividers, areas and flow lines, with their names and dimensions</li><li>Layout days (dates and time slots) and the layout on each day</li><li>Other settings such as colors, legends and the output language</li><li>Text you enter by voice (saved as the text in the box). Microphone audio is only turned into text on the device; it is never recorded, saved or sent</li></ul>
 <p>This data never leaves your device except when you export it as layout PDFs, Excel files or site backup files (zip) and share it. Handling after such sharing is under your control.</p>
@@ -148,6 +152,8 @@
 <p>[Optional sign-in for sharing between your devices]<br>Signing in is optional. Every feature except sharing through the cloud works without signing in. Only if you choose to sign in, so that you can share sites with your other devices or with people in your organization, the following information is processed by Firebase (Firebase Authentication, Cloud Firestore, Cloud Storage for Firebase and Cloud Functions for Firebase) of Google LLC.</p>
 <ul><li>Your email address and how you signed in (email, Google or Apple)</li><li>A user ID issued by Firebase (an alphanumeric identifier)</li><li>Your password, if you registered with email (managed by Firebase Authentication; the Operator cannot see it)</li><li>The email address received from Google or Apple when you sign in with them (if you choose &quot;Hide My Email&quot; with Apple, the relay address issued by Apple)</li><li>The user number and display name the app assigns, the organization you belong to, and invitation codes for the organization (each usable once and valid for 7 days)</li><li>Copies of the sites you share (the site contents listed above under &quot;stored only on your device&quot;, packed into a zip file), with the site name, update time and the user who updated it. As an exception to &quot;never leaves your device&quot; above, these are stored in Cloud Storage for Firebase and Cloud Firestore only when you sign in and share them. People in the same organization can read them</li><li>If your company has a contract, the date until which Pro can be used</li></ul>
 <p>When you are signed in, the user ID sent to RevenueCat to check purchase status is the Firebase user ID above (your email address is not sent).</p>
+<p>[Anonymous usage data and reasons for leaving]</p>
+<ul><li>To improve the app, once a day it sends the daily counts of which features were used, together with the app version, device type, language, plan category (free, free trial or paid), a range for the days since installation and a range for how often the app is used, to Firebase (Cloud Functions for Firebase and Cloud Firestore) of Google LLC, which the Operator uses. This is sent even if you are not signed in.</li><li>Nothing that identifies you or your device is sent (no user ID, device ID, advertising identifier, email address, entered content, drawings or photos, or location). The sender&#x27;s IP address is not stored either (a value derived from the IP address is used temporarily to limit abusive sending).</li><li>If you turn off &quot;Send anonymous usage data&quot; in the app, recording and sending stop and the counts stored on your device are deleted.</li><li>When you cancel a subscription or delete your account, we ask for your reason for leaving (optional). Answers (reason, comments and the plan and device categories) are stored without linking them to your account, email address or organization. Please do not write names, addresses or site names in the comments.</li></ul>
 <p>[Voice input]</p>
 <ul><li>When you use voice input, what you say is converted to text by your device&#x27;s speech recognition.</li><li>On iPhone and iPad, the conversion happens only on the device and the audio is not sent anywhere (including Apple&#x27;s servers). On devices that cannot convert speech on the device, voice input is not available.</li><li>On Android, devices that support on-device recognition convert speech on the device. On devices that do not, the operating system&#x27;s speech recognition may process it on Google&#x27;s servers (Google&#x27;s privacy policy applies).</li><li>The Operator does not collect or store voice data. You can stop microphone access at any time in your device settings.</li></ul>
 </article>
@@ -158,6 +164,7 @@
 <p>Data on your device is processed solely on that device in order to provide the app&#x27;s features.</p>
 <p>Sign-in information (optional) is used only for the following purposes. It is not used for analytics, advertising, or sale.</p>
 <ul><li>Signing in and confirming your identity</li><li>Carrying your purchase status over between your devices</li><li>Sharing sites between your own devices and with people in your organization, backups, and checking company contracts</li><li>Guiding you when you reset your password</li><li>Responding to account inquiries and preventing misuse</li></ul>
+<p>Anonymous usage data and reasons for leaving (optional) are used only to improve the app (to understand which features are used, where the app is hard to use and why people leave). They are not used to identify you, for advertising or for sale.</p>
 </article>
 <article>
 <h2>4. Provision to Third Parties</h2>
@@ -171,6 +178,7 @@
 <h2>5. Provision to Third Parties Located Overseas</h2>
 <p>Because the app uses RevenueCat, Inc. (United States) to check purchase status, the anonymous user ID and purchase records are processed in the United States. The company takes security measures under its privacy policy and data processing terms. For information on the personal-information protection system in the United States, please refer to the information published by the Personal Information Protection Commission of Japan.</p>
 <p>Sign-in information (optional) is processed by Firebase of Google LLC (United States). The copies of the sites you share are stored in Japan (Tokyo region), but sign-in processing (Firebase Authentication) may take place in the United States and other countries. The company takes security measures under its data processing terms. For information on the personal-information protection system in the United States, please refer to the information published by the Personal Information Protection Commission of Japan.</p>
+<p>Anonymous usage data and reasons for leaving are processed by Firebase of Google LLC (United States) and stored in Japan (Tokyo region). For information on the personal-information protection system in the United States, please refer to the information published by the Personal Information Protection Commission of Japan.</p>
 <p>The list used to introduce the Operator&#x27;s other apps is fetched from GitHub Pages of GitHub, Inc. (United States), so the communication for fetching it (such as your device&#x27;s IP address) may be processed in the United States and other countries. For information on the personal-information protection system in the United States, please refer to the information published by the Personal Information Protection Commission of Japan.</p>
 </article>
 <article>
@@ -179,7 +187,7 @@
 </article>
 <article>
 <h2>7. Retention Period</h2>
-<ul><li>Purchase status records are kept on the RevenueCat, Inc. service for as long as needed to manage the subscription.</li><li>Sign-in information (optional) and the copies of sites you shared to the cloud are kept until you delete your account. To delete your account, please contact us through the contact form. After confirming your identity, we delete the sign-in information and the copies of sites you shared.</li><li>Data on your device remains there until you delete it or uninstall the app. The retention period is under your control.</li></ul>
+<ul><li>Purchase status records are kept on the RevenueCat, Inc. service for as long as needed to manage the subscription.</li><li>Sign-in information (optional) and the copies of sites you shared to the cloud are kept until you delete your account. You can delete it at any time with &quot;Delete account&quot; on the &quot;Cloud sharing&quot; screen in the app. This deletes the sign-in information, your membership in an organization, the invitation codes you created, and the copies of sites you shared to the cloud from your own organization. Data on your device is not deleted. If your company has a contract, the date until which Pro can be used is kept as a billing record, and deleting the account does not cancel the contract (to cancel it, please contact us through the contact form).</li><li>Anonymous usage data is kept as daily totals, and reasons for leaving one by one, for as long as needed to improve the app (about 3 years as a guideline). Because neither is linked to you, they cannot be deleted individually.</li><li>Data on your device remains there until you delete it or uninstall the app. The retention period is under your control.</li></ul>
 </article>
 <article>
 <h2>8. User Rights</h2>
