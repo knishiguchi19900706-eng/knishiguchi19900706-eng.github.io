@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>配置ナビ / Layout Navi — NK-FIELD</title>
+<style>
+  .hero { text-align: center; }
+  .hero img { border-radius: 22px; box-shadow: 0 4px 14px rgba(30,58,95,.18); margin-bottom: 12px; }
+  .hero p { text-align: left; }
+  .hero .note { text-align: center; color: var(--muted); font-size: 13px; margin-top: 10px; }
+</style>
+<meta name="description" content="図面に重機・車両・保安設備を置くだけで、現場の配置図ができる iPhone・iPad アプリ。">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --navy: #1E3A5F; --navy-light: #2B5282; --green: #2F8F5B;
+    --ink: #1A2733; --muted: #5B6B7B; --paper: #F5F7FA; --line: #D9E1EA;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+    color: var(--ink); background: var(--paper); line-height: 1.85;
+  }
+  header {
+    background: linear-gradient(160deg, var(--navy-light) 0%, var(--navy) 100%);
+    color: #fff; padding: 34px 20px; text-align: center;
+  }
+  header h1 { font-size: 24px; font-weight: 800; }
+  header p { font-size: 13px; margin-top: 6px; opacity: .92; }
+  .langbar { display: flex; justify-content: center; gap: 8px; margin-bottom: 16px; }
+  .langbar button {
+    font: inherit; font-size: 13px; cursor: pointer;
+    background: rgba(255,255,255,.14); color: #fff;
+    border: 1px solid rgba(255,255,255,.5); border-radius: 999px; padding: 5px 18px;
+  }
+  .langbar button[aria-pressed="true"] { background: #fff; color: var(--navy); font-weight: 700; border-color: #fff; }
+  main { max-width: 820px; margin: 0 auto; padding: 30px 16px 40px; }
+  article {
+    background: #fff; border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px 22px; margin-bottom: 16px; box-shadow: 0 3px 12px rgba(30,58,95,.05);
+  }
+  h2 { font-size: 17px; color: var(--navy); margin-bottom: 10px; }
+  p, li { font-size: 15px; word-break: break-word; }
+  p + p, p + ul, ul + p { margin-top: 8px; }
+  ul { padding-left: 1.3em; }
+  a { color: var(--navy-light); word-break: break-all; }
+  footer {
+    text-align: center; padding: 24px 16px 40px; font-size: 13px;
+    color: var(--muted); border-top: 1px solid var(--line); background: #fff;
+  }
+  footer a { color: var(--navy-light); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="langbar">
+    <button type="button" id="btn-ja" aria-pressed="true">日本語</button>
+    <button type="button" id="btn-en" aria-pressed="false">English</button>
+  </div>
+  <h1 data-ja="配置ナビ" data-en="Layout Navi">配置ナビ</h1>
+  <p data-ja="図面に置くだけで、現場の配置図" data-en="Place stamps on your drawing to make a site layout plan">図面に置くだけで、現場の配置図</p>
+</header>
+<main id="lang-ja">
+<article class="hero"><img src="icon.png" alt="" width="96" height="96"><p>配置ナビは、工事現場の図面の上に、クレーン・トラック・バックホーなどの重機や車両、カラーコーン・バリケード・仮囲いなどの保安設備を置いて、配置図（搬入計画図・作業帯の図）を作る iPhone・iPad アプリです。朝礼や打合せの前に、現場のスマホ・タブレット 1 台で仕上げられます。</p></article>
+<article><h2>図面を取り込んで、選んで置くだけ</h2><p>PDF（取り込むページを選べます）・画像・DXF の図面を取り込み、分類の一覧から重機や資材を選んで、置きたい所をタップします。置く前に、その位置・向き・大きさで薄く表示されるので、見たとおりに置けます。</p></article>
+<article><h2>実際の大きさの比で置ける</h2><p>図面の 2 点と実際の距離を入れる、または縮尺（1/100 など）を選ぶと、重機や車両が図面と同じ縮尺の大きさになります。向きは 90°・15° 刻みや数値で、大きさは幅・高さを別々に変えられます。</p></article>
+<article><h2>コーンバーやバリケードは線で並べる</h2><p>カラーコーン・コーンバー・バリケード・仮囲いなどは、図面上の点を順にタップすると、その線に沿って並びます。囲んで閉じることもできます。</p></article>
+<article><h2>日ごとの配置図（Pro）</h2><p>搬入や作業の日ごとに配置を分けて持てます。前の日の配置を写して直す、前の日との違い（増えた・減った・動いた）を一覧で確かめる、といった使い方ができます。</p></article>
+<article><h2>凡例つきの PDF・Excel で渡す</h2><p>置いた物の種類と個数を凡例にまとめ、図面と一緒に PDF にして、メール・LINE・AirDrop などで渡せます。Pro では、後から直せる Excel（図形として置いたシート）にも出力できます。</p></article>
+<article><h2>電波のない場所でも</h2><p>図面の取り込みから PDF の作成まで通信を使いません。図面や配置は端末の中だけに保存され、外部に送りません。現場ごとのバックアップ（ZIP）を書き出して、機種変更のときに取り込めます。</p></article>
+<article><h2>2 週間、すべての機能を無料で</h2><p>はじめの 2 週間は、Pro のすべての機能を無料で試せます。お金はかからず、自動で有料にはなりません。その後も無料版で、図面 3 枚（通算）までの配置図の作成・PDF の出力・バックアップを使えます。Pro の料金は「特定商取引法に基づく表記」をご覧ください。</p></article>
+<article><h2>サンプル図面で試す</h2><p>手元に図面がないときは、架空の敷地図（<a href="./sample-site-plan-ja.png">サンプル図面</a>）を開いて「ファイル」に保存し、アプリの図面の取り込みで選ぶと、すぐに試せます。</p></article>
+<article><h2>こんな方に</h2><p>現場監督・職長・重機や車両の手配をする方など、搬入計画・重機の配置・作業帯や通行止めの図を作る方。</p></article>
+<article><h2>サポート</h2><ul><li><a href="./privacy.html">プライバシーポリシー</a></li><li><a href="./terms.html">利用規約</a></li><li><a href="./tokushoho.html">特定商取引法に基づく表記</a></li><li><a href="https://forms.gle/2r84AJXZMPDaVMsd6">お問い合わせ</a></li></ul></article>
+</main>
+<main id="lang-en" hidden>
+<article class="hero"><img src="icon.png" alt="" width="96" height="96"><p>Layout Navi is an iPhone and iPad app for making construction site layout plans. Place cranes, trucks, excavators and other machines and vehicles, plus cones, barricades and hoarding, on top of your site drawing. Finish a delivery plan or work-zone plan on one device before the morning meeting.</p></article>
+<article><h2>Import a drawing, pick and place</h2><p>Import a PDF (choose which pages), an image or a DXF drawing. Pick a machine or material from the list and tap where it goes. A faint preview shows the position, direction and size before you place it, so what you see is what you get.</p></article>
+<article><h2>Placed at true relative size</h2><p>Enter the real distance between two points on the drawing, or pick a scale such as 1:100, and machines and vehicles appear at the same scale as the drawing. Turn them in 90° or 15° steps or by a number, and change width and height separately.</p></article>
+<article><h2>Lay cone bars and barricades along a line</h2><p>For cones, cone bars, barricades and hoarding, tap points on the drawing and the items line up along that path. You can also close the line into an enclosure.</p></article>
+<article><h2>A layout for each day (Pro)</h2><p>Keep a separate layout for each delivery or work day. Copy the previous day and adjust it, and check what was added, removed or moved since the day before in a list.</p></article>
+<article><h2>Share as a PDF or Excel file with a legend</h2><p>A legend lists each kind of item and how many were placed. Export it with the drawing as a PDF and send it by email, messaging or AirDrop. With Pro, you can also export an Excel file whose shapes can be edited later.</p></article>
+<article><h2>Works without a signal</h2><p>Importing drawings through creating the PDF works offline. Your drawings and layouts stay on your device and are never sent anywhere. Export a backup (ZIP) for each site and import it when you change devices.</p></article>
+<article><h2>Every feature free for 2 weeks</h2><p>Try every Pro feature free for the first 2 weeks. It costs nothing and does not turn into a paid plan. After that, the free version still lets you make layout plans with up to 3 drawings in total, export PDFs and make backups. See the Commercial Transactions Act notice for Pro prices.</p></article>
+<article><h2>Try it with a sample drawing</h2><p>If you have no drawing at hand, open this fictional site plan (<a href="./sample-site-plan-en.png">sample drawing</a>), save it to Files, and pick it when importing a drawing in the app.</p></article>
+<article><h2>Made for</h2><p>Site managers, foremen and anyone who arranges machines and vehicles: people who draw delivery plans, machine layouts, and work-zone or road-closure plans.</p></article>
+<article><h2>Support</h2><ul><li><a href="./privacy.html">Privacy Policy</a></li><li><a href="./terms.html">Terms of Use</a></li><li><a href="./tokushoho.html">Commercial Transactions Act notice</a></li><li><a href="https://forms.gle/2r84AJXZMPDaVMsd6">Contact</a></li></ul></article>
+</main>
+<footer>
+  <p><a href="./" data-ja="配置ナビ トップ" data-en="Layout Navi home">配置ナビ トップ</a> ・
+  <a href="./privacy.html" data-ja="プライバシーポリシー" data-en="Privacy Policy">プライバシーポリシー</a> ・
+  <a href="./terms.html" data-ja="利用規約" data-en="Terms of Use">利用規約</a> ・
+  <a href="./tokushoho.html" data-ja="特定商取引法に基づく表記" data-en="Commercial Transactions Act notice">特定商取引法に基づく表記</a> ・
+  <a href="https://forms.gle/2r84AJXZMPDaVMsd6" data-ja="お問い合わせ" data-en="Contact">お問い合わせ</a></p>
+  <p>© 2026 NK-FIELD</p>
+</footer>
+
+<script>
+  (function () {
+    var ja = document.getElementById('lang-ja'), en = document.getElementById('lang-en');
+    var bja = document.getElementById('btn-ja'), ben = document.getElementById('btn-en');
+    function set(lang) {
+      ja.hidden = lang !== 'ja'; en.hidden = lang !== 'en';
+      bja.setAttribute('aria-pressed', lang === 'ja'); ben.setAttribute('aria-pressed', lang === 'en');
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-ja]').forEach(function (el) { el.textContent = el.getAttribute('data-' + lang); });
+    }
+    bja.onclick = function () { set('ja'); };
+    ben.onclick = function () { set('en'); };
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = (navigator.language || 'en').toLowerCase();
+    set(q === 'en' || q === 'ja' ? q : (nav.indexOf('ja') === 0 ? 'ja' : 'en'));
+  })();
+</script>
+
+</body>
+</html>
